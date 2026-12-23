@@ -9,7 +9,7 @@ Windows printing studio for pages, labels, and roll layouts. Use the printers al
 - The installer proposes `C:\Infinity\Print`. You can choose another folder. A Start menu shortcut is included. The desktop shortcut is optional. To pin the program to the taskbar, open it, right-click its taskbar icon and choose **Pin to taskbar**. Setup does not change pins automatically.
 - The installer does not install printer drivers. Roll feed, cutting, and custom sizes depend on the printer and its Windows driver; a listed paper size does not confirm physical roll support.
 
-- The installer is not digitally signed. Windows may show an unknown publisher warning. The release checksums are listed below.
+- The installer is not digitally signed. Windows may show an unknown publisher warning.
 
 ## العربية
 
@@ -20,13 +20,6 @@ Infinity Print استوديو طباعة لويندوز: محرّر صفحات،
 - المسار الافتراضي `C:\Infinity\Print` وبتقدر تختار مسار ثاني. في اختصار لقائمة ابدأ، واختصار سطح المكتب اختياري. لتثبيت البرنامج على شريط المهام، افتح البرنامج واضغط بزر الفأرة اليمين على أيقونته بالشريط واختر **Pin to taskbar**. المثبّت ما بيغيّر اختصارات شريط المهام تلقائيًا.
 - المثبّت ما بيضيف تعريفات طابعات. دعم تغذية الرول والقص والمقاسات الخاصة بيعتمد على الطابعة وتعريفها في ويندوز.
 
-- المثبّت غير موقّع رقمياً، وقد يعرض ويندوز تنبيه ناشر غير معروف. بصمات ملفات التحميل موجودة تحت.
-
-### SHA-256
-
-```text
-3c46d79e5b557bc700f98ab39ab4ca443e6b2cb562ce85c5cb543de670b1c84c  Infinity-Print-Setup-0.4.1-x64.exe
-d71e846ebd5015523e606f2ccecd57430b94fb01961cb27ce864ac8d768e9639  Infinity-Print-Portable-0.4.1-x64.zip
-```
+- المثبّت غير موقّع رقمياً، وقد يعرض ويندوز تنبيه ناشر غير معروف.
 
 Developed by Anas Ghalioun | [inftv.site](https://inftv.site/)
